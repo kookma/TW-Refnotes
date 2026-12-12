@@ -1,12 +1,18 @@
+created: 20261212175915883
+modified: 20261212183510188
 tags: $:/tags/Macro
 title: $:/plugins/kookma/refnotes/macros/abbr
 type: text/vnd.tiddlywiki
 
 \define abbr(term:"", dict:"Glossary")
-<$set name="abbreviation" 
- tiddler=<<__dict__>>
- index=<<__term__>>
- emptyValue="Term not found">
- <span class=refnotes-abbr><abbr title=<<abbreviation>> ><$text text=<<__term__>> /></abbr></span>
+<$set name="glossaryText" tiddler=<<__term__>> field="glossary" emptyValue="">
+<span class="refnotes-abbr">
+<$list filter="[<glossaryText>!match[]]" variable="unused"><$link to=<<__term__>>><abbr title=<<glossaryText>>><$text text=<<__term__>>/></abbr></$link></$list>
+<$list filter="[<glossaryText>match[]]" variable="unused">
+<$set name="expansion" tiddler=<<__dict__>> index=<<__term__>> emptyValue="Term not found">
+<abbr title=<<expansion>>><$text text=<<__term__>>/></abbr>
+</$set>
+</$list>
+</span>
 </$set>
 \end

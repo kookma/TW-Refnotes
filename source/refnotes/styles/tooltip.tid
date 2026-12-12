@@ -1,3 +1,11 @@
+created: 20261212171724488
+modified: 20261212172839152
+tags: $:/tags/Stylesheet
+title: $:/plugins/kookma/refnotes/styles/tooltip
+type: text/vnd.tiddlywiki
+
+\rules only filteredtranscludeinline transcludeinline macrodef macrocallinline
+
 /* tooltip class used for ref, fnote and other macros */
 .refnotes-tooltip {
 	position: relative;
@@ -11,8 +19,7 @@
 
 .refnotes-tooltip .refnotes-tooltiptext {
 	visibility: hidden;
-	background-color: #fff;
-	color: #222222; 
+	background-color: <<colour background>>;
 	text-align: left;
 	border-radius: 2px;
 	padding: 5px 10px;
@@ -36,7 +43,7 @@
 
 .refnotes-tooltip:hover .refnotes-tooltiptext {
 	visibility: visible;
-	/*opacity: 0.9;*/
+	opacity: 1;
 }
 
 /* for small screens */

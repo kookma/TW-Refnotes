@@ -1,13 +1,16 @@
 {
     "title": "$:/plugins/kookma/refnotes",
+    "version": "1.9.2",
+    "stability": "STABILITY_2_STABLE",
     "name": "Refnotes",
     "description": "References, citations, footnotes and abbreviations in Tiddlywiki",
     "author": "Mohammad Rahmani",
-    "version": "1.9.0",
-    "core-version": ">=5.2.1",
     "source": "https://github.com/kookma/TW-Refnotes",
-    "list": "",
-    "plugin-type": "plugin",
+    "list": "readme license history",
+    "plugin-priority": "",
     "parent-plugin": "",
-    "dependents": ""
+    "dependents": "",
+    "plugin-type": "plugin",
+    "core-version": ">=5.2.5",
+    "packaged-by": "Gatha on 12th December 2026, 20:42:02"
 }
